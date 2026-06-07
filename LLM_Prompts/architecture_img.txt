@@ -1,0 +1,8 @@
+A professional, high-resolution AI system architecture diagram for a Retrieval-Augmented Generation (RAG) system titled 'MYRA'.
+The layout is horizontal (Left-to-Right), 
+featuring four distinct phases: Data Ingestion, Multi-Stage Retrieval, LLM Generation, and Evaluation
+Use a clean, modern academic aesthetic with a white background and professional blue/gray/teal accents
+Key nodes include: 'FAISS Vector DB', 'Cross-Encoder Reranker', 'LLM Router (Groq/Gemini)', and 'Grounding Guardrail'
+Use thin, crisp directional arrows and sans-serif technical typography
+The style should be minimalist and engineering-focused, suitable for a university thesis or technical report
+No shadows, no 3D effects, flat professional 2D design
